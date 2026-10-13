@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ section.title }} · {{ config.title }}{% endblock title %}
+{% block content %}
+  <section class="interior-page ux-page" aria-labelledby="user-experience-heading">
+    <a class="back-link" href="{{ get_url(path='/') }}">← home</a>
+    <div class="section-heading"><h1 id="user-experience-heading">user experience</h1><span class="heading-rule" aria-hidden="true"></span></div>
+    <p>{{ section.description }}</p>
+    <div class="project-list">
+      {% for item in section.pages %}
+        <article class="project-item"><div>
+          <h2><a href="{{ item.permalink }}">{{ item.title }} <span aria-hidden="true">↠</span></a></h2>
+          <p>{{ item.description }}</p>
+        </div></article>
+      {% endfor %}
+    </div>
+  </section>
+{% endblock content %}

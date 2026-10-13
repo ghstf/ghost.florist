@@ -19,6 +19,20 @@
     {% endif %}
   </section>
 
+  <section class="home-section ux-home-section" aria-labelledby="user-experience-heading">
+    <div class="section-heading"><h2 id="user-experience-heading">user experience</h2><span class="heading-rule" aria-hidden="true"></span></div>
+    <p class="ux-intro">Case studies and explorations in product design, interaction, and developer experience.</p>
+    {% set ux = get_section(path="user-experience/_index.md") %}
+    <div class="project-list">
+      {% for item in ux.pages %}
+        <article class="project-item"><div>
+          <h3><a href="{{ item.permalink }}">{{ item.title }} <span aria-hidden="true">↠</span></a></h3>
+          <p>{{ item.description }}</p>
+        </div></article>
+      {% endfor %}
+    </div>
+  </section>
+
   <section class="home-section consulting-home-section" aria-labelledby="consulting-heading">
     <div class="section-heading"><h2 id="consulting-heading">consulting</h2><span class="heading-rule" aria-hidden="true"></span></div>
     <p>I help teams build digital credential systems using open standards.</p>

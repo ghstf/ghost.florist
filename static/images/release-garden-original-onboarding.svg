@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title description">
+  <title id="title">Original three-step onboarding instructions, reconstructed</title>
+  <desc id="description">An illustrated static guide with three commands: rls login, rls project create "my project", and rls push 0.1.0 dist/*. This is a reconstruction, not a screenshot of the original interface.</desc>
+  <rect width="1100" height="620" rx="8" fill="#faf9f5"/>
+  <g fill="#183d31" font-family="Arial, Helvetica, sans-serif">
+    <text x="70" y="68" font-size="30" font-weight="600">Three steps to your first release</text>
+    <text x="70" y="105" font-size="20" fill="#66756c">A static guide: read the instructions, then run each command.</text>
+    <g fill="none" stroke="#366857" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M157 179 Q551 173 964 180 Q974 181 974 192 L970 507 Q970 516 957 515 L159 519 Q147 519 148 506 L145 191 Q145 179 157 179 Z" fill="#f3f5ed"/>
+      <path d="M148 218 Q550 222 973 218"/>
+      <path d="M170 199h1 M183 199h1 M196 199h1" stroke-width="3"/>
+      <path d="M190 312 Q550 310 925 314 M190 410 Q550 414 925 410" stroke="#d6dfd2" stroke-width="1.5"/>
+      <path d="M102 253 Q79 250 79 272 Q80 294 104 294 Q127 293 125 273 Q125 251 102 253 Z" fill="#faf9f5"/>
+      <path d="M103 352 Q79 349 80 373 Q81 394 104 393 Q127 393 125 371 Q125 350 103 352 Z" fill="#faf9f5"/>
+      <path d="M103 451 Q80 448 79 471 Q80 495 104 493 Q126 492 125 471 Q125 449 103 451 Z" fill="#faf9f5"/>
+      <path d="M103 305 Q100 321 103 338 M103 405 Q106 421 103 438" stroke-dasharray="3 7"/>
+    </g>
+    <g text-anchor="middle" font-family="Georgia, serif" font-size="24">
+      <text x="103" y="282">1</text>
+      <text x="103" y="381">2</text>
+      <text x="103" y="480">3</text>
+    </g>
+    <g font-size="18" fill="#66756c">
+      <text x="190" y="255">Sign in</text>
+      <text x="190" y="355">Create a project</text>
+      <text x="190" y="455">Publish a release</text>
+    </g>
+    <g font-family="'Courier New', monospace" font-size="28">
+      <text x="190" y="291">rls login</text>
+      <text x="190" y="391">rls project create "my project"</text>
+      <text x="190" y="491">rls push 0.1.0 dist/*</text>
+    </g>
+    <text x="550" y="569" text-anchor="middle" font-size="18" fill="#66756c">Illustrated reconstruction · not the original interface</text>
+  </g>
+</svg>

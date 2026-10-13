@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" role="img" aria-labelledby="title description">
+  <title id="title">From scattered steps to a connected onboarding flow</title>
+  <desc id="description">Two journeys pass through a browser, terminal, browser authentication, email, and terminal. The fragmented journey has wandering, disconnected arrows and leaves the user to decide what comes next. The release.garden journey has a clear path and shared progress that updates as actions are completed.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#366857" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <g id="browser" fill="#faf9f5" stroke="#366857" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-49-30 Q-51-34-46-34 L46-33 Q51-33 50-27 L49 33 Q49 37 44 36 L-47 35 Q-52 35-51 29 Z"/>
+      <path d="M-50-14 Q0-16 50-14"/>
+      <path d="M-40-24h1 M-31-24h1 M-22-24h1" stroke-width="3"/>
+      <path d="M-34 0 L13 1 M-34 10 L30 11 M-34 21 L-7 20"/>
+    </g>
+    <g id="terminal" fill="#faf9f5" stroke="#366857" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-49-33 L47-34 Q52-34 51-27 L50 33 Q50 36 45 36 L-47 35 Q-52 35-51 29 L-51-28 Q-51-33-49-33 Z"/>
+      <path d="M-50-14 L50-15 M-40-24h1 M-31-24h1 M-22-24h1"/>
+      <path d="M-32 0 L-22 9 L-32 18 M-10 19 L13 18"/>
+    </g>
+    <g id="email" fill="#faf9f5" stroke="#366857" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-47-25 Q0-27 47-24 L49 29 Q0 32-48 29 Z"/>
+      <path d="M-46-23 L1 10 L46-23 M-47 28 L-20 0 M48 28 L21 0"/>
+      <path d="M-15-43 Q0-52 15-43 M-9-36 Q0-41 9-36"/>
+    </g>
+  </defs>
+  <rect width="1100" height="760" rx="8" fill="#faf9f5"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#183d31">
+    <text x="48" y="61" font-size="30" font-weight="600">Scattered steps</text>
+    <text x="48" y="96" font-size="20" fill="#66756c">The user carries the instructions, the context, and the progress.</text>
+    <g fill="none" stroke="#366857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8" marker-end="url(#arrow)">
+      <path d="M176 178 C204 131 244 156 239 188 S231 250 269 244"/>
+      <path d="M381 242 C431 248 397 157 450 157 C473 157 474 168 478 176"/>
+      <path d="M598 180 C625 130 671 141 658 183 S656 249 692 239"/>
+      <path d="M802 238 C846 286 848 168 887 178"/>
+    </g>
+    <use href="#browser" transform="translate(120 180) rotate(-4)"/>
+    <use href="#terminal" transform="translate(330 241) rotate(4)"/>
+    <use href="#browser" transform="translate(540 181) rotate(-3)"/>
+    <use href="#email" transform="translate(750 239) rotate(5)"/>
+    <use href="#terminal" transform="translate(960 180) rotate(-4)"/>
+    <g text-anchor="middle" font-size="21">
+      <text x="120" y="249">Find instructions</text>
+      <text x="330" y="310">Install the CLI</text>
+      <text x="540" y="250">Create an account</text>
+      <text x="750" y="310">Check email</text>
+      <text x="960" y="249">Figure out setup</text>
+    </g>
+    <g font-family="Georgia, serif" font-style="italic" font-size="26" fill="#718a7a">
+      <text x="223" y="135" transform="rotate(-12 223 135)">next?</text>
+      <text x="838" y="304" transform="rotate(8 838 304)">where was I?</text>
+    </g>
+    <path d="M48 356 Q550 353 1052 357" stroke="#d6dfd2" fill="none"/>
+    <text x="48" y="411" font-size="30" font-weight="600">One connected journey</text>
+    <text x="48" y="446" font-size="20" fill="#66756c">The same environments, with a clear next step and shared progress.</text>
+    <path d="M70 485 Q560 478 1026 486 L1028 611 Q520 618 69 610 Z" fill="#e8eee2"/>
+    <g fill="none" stroke="#366857" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)">
+      <path d="M177 533 Q223 529 271 533"/>
+      <path d="M387 533 Q432 537 481 533"/>
+      <path d="M597 533 Q643 529 691 533"/>
+      <path d="M807 533 Q853 537 901 533"/>
+    </g>
+    <use href="#browser" transform="translate(120 533) rotate(-2)"/>
+    <use href="#terminal" transform="translate(330 533) rotate(2)"/>
+    <use href="#browser" transform="translate(540 533) rotate(-1)"/>
+    <use href="#email" transform="translate(750 533) rotate(2)"/>
+    <use href="#terminal" transform="translate(960 533) rotate(-2)"/>
+    <g text-anchor="middle" font-size="21">
+      <text x="120" y="592">Start on the page</text>
+      <text x="330" y="592">Install the CLI</text>
+      <text x="540" y="592">Enter email</text>
+      <text x="750" y="592">Click magic link</text>
+      <text x="960" y="592">Keep going</text>
+    </g>
+    <g fill="none" stroke="#366857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M121 629 L120 651 Q120 658 130 658 L949 657 Q960 657 960 648 L959 629"/>
+      <path d="M330 630 L331 657 M540 630 L539 657 M750 630 L751 657 M539 658 L540 680"/>
+    </g>
+    <rect x="283" y="680" width="534" height="45" rx="22" fill="#faf9f5" stroke="#366857" stroke-width="1.8"/>
+    <path d="M306 703 L312 709 L323 695" fill="none" stroke="#366857" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="562" y="708" font-size="20" text-anchor="middle">Guided steps · progress updates automatically</text>
+  </g>
+</svg>

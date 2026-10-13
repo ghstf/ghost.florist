@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="title description">
+  <title id="title">Sign in from the terminal, without a separate registration flow</title>
+  <desc id="description">Three illustrated panels show running rls login in a terminal, entering an email address in the browser, and successful authentication in the terminal after clicking the email magic link. The screens are simplified illustrations.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#366857" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="560" rx="8" fill="#faf9f5"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#183d31">
+    <text x="55" y="62" font-size="30" font-weight="600">A small sign-in, one connected flow</text>
+    <text x="55" y="100" font-size="20" fill="#66756c">The browser handles authentication. The terminal picks up where you left off.</text>
+    <g font-size="21">
+      <text x="55" y="155">1 / Run the command</text>
+      <text x="405" y="155">2 / Enter your email</text>
+      <text x="755" y="155">3 / You're signed in</text>
+    </g>
+    <g stroke="#366857" stroke-width="2.2" fill="#f3f5ed" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M62 183 Q55 183 55 191 L57 373 Q57 381 65 380 L341 382 Q350 382 349 373 L350 191 Q350 182 341 183 Z"/>
+      <path d="M411 184 Q404 184 405 192 L403 373 Q403 382 413 382 L693 380 Q700 380 700 371 L699 191 Q699 183 690 184 Z"/>
+      <path d="M762 182 Q753 182 754 193 L756 372 Q756 381 765 380 L1039 382 Q1048 382 1048 372 L1046 191 Q1046 183 1038 183 Z"/>
+      <path d="M56 222 Q200 224 349 223 M405 223 Q550 220 699 223 M755 222 Q900 225 1047 222" fill="none"/>
+      <path d="M75 204h1 M87 204h1 M99 204h1 M425 204h1 M437 204h1 M449 204h1 M775 204h1 M787 204h1 M799 204h1" stroke-width="3"/>
+      <path d="M366 279 Q378 276 391 279" fill="none" marker-end="url(#arrow)"/>
+      <path d="M552 396 L552 441 Q552 449 561 449 L892 449 Q901 449 901 441 L901 396" fill="none" marker-end="url(#arrow)"/>
+      <path d="M424 254 L678 255 L679 295 L424 294 Z" fill="#faf9f5"/>
+      <path d="M425 313 L557 312 L558 351 L424 351 Z" fill="#e4ebdc"/>
+      <path d="M777 266 L785 274 L801 256" fill="none"/>
+    </g>
+    <text x="78" y="279" font-family="'Courier New', monospace" font-size="27">$ rls login</text>
+    <text x="78" y="324" font-size="18" fill="#66756c">Opening your browser…</text>
+    <text x="438" y="280" font-size="18" fill="#66756c">Your email address</text>
+    <text x="491" y="338" text-anchor="middle" font-size="17">Send magic link</text>
+    <text x="814" y="276" font-size="24">Signed in.</text>
+    <text x="777" y="317" font-size="18" fill="#66756c">Account ready.</text>
+    <text x="777" y="345" font-size="18" fill="#66756c">Device authorized.</text>
+    <rect x="586" y="426" width="279" height="46" rx="23" fill="#faf9f5" stroke="#366857" stroke-width="1.8"/>
+    <g fill="none" stroke="#366857" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M603 440 L629 440 L629 458 L603 458 Z M604 441 L616 450 L628 441"/>
+    </g>
+    <text x="741" y="455" text-anchor="middle" font-size="19">Click email magic link</text>
+    <text x="550" y="521" text-anchor="middle" font-size="18" fill="#66756c">Simplified illustration · no separate username or password setup</text>
+  </g>
+</svg>

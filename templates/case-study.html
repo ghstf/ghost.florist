@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }} · {{ config.title }}{% endblock title %}
+{% block content %}
+  <article class="interior-page case-study">
+    <a class="back-link" href="{{ get_url(path='/') }}#user-experience-heading">← user experience</a>
+    <header class="case-study-header">
+      <p class="case-study-kicker">case study / {{ page.extra.product }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="case-study-subtitle">{{ page.description }}</p>
+      <p class="case-study-disciplines">{{ page.extra.disciplines }}</p>
+      <dl class="case-study-details">
+        <div><dt>Role</dt><dd>{{ page.extra.role }}</dd></div>
+        <div><dt>Product</dt><dd>{{ page.extra.product }}</dd></div>
+        <div><dt>Status</dt><dd>{{ page.extra.status }}</dd></div>
+      </dl>
+    </header>
+    <div class="case-study-content">{{ page.content | safe }}</div>
+    <footer class="case-study-footer">
+      <a href="https://release.garden/">Try release.garden <span aria-hidden="true">↠</span></a>
+      <a href="{{ get_url(path='/') }}#user-experience-heading">← back to user experience</a>
+    </footer>
+  </article>
+{% endblock content %}
