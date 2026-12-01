@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460" role="img" aria-labelledby="title">
+  <title id="title">From revoking a device to verifying the change</title>
+  <rect width="1100" height="460" fill="#faf9f5"/>
+  <g fill="none" stroke="#366857" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 132 Q118 119 132 120 L257 122 Q270 122 270 135 L268 226 L118 225 Z M118 226 L99 247 Q139 255 289 248 L268 226" fill="#e3eee6"/>
+    <path d="M173 155l39 39 M212 156l-39 39"/>
+    <path d="M311 193 Q356 179 398 193 M385 181l15 13-18 8"/>
+    <path d="M465 127 Q463 113 484 113 L630 116 Q645 116 645 130 L643 247 Q642 259 628 259 L486 256 Q466 256 465 240 Z" fill="#e3eee6"/>
+    <path d="M496 116v140 M518 152l95-1 M518 185l95 1 M518 218l71 1"/>
+    <path d="M695 193 Q739 178 782 193 M768 181l16 13-19 8"/>
+    <path d="M827 131 Q826 119 841 118 L989 120 Q1003 121 1002 134 L1000 241 Q1000 253 986 253 L838 251 Q825 250 826 238 Z M827 152 L1002 152" fill="#e3eee6"/>
+    <path d="M888 200l16 15 32-36"/>
+  </g>
+  <g fill="#244b3e" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="194" y="319" font-size="28">You revoke a device</text>
+    <text x="550" y="319" font-size="28">Anchor records it</text>
+    <text x="914" y="319" font-size="28">An app checks the proof</text>
+  </g>
+</svg>

@@ -9,6 +9,8 @@ product = "release.garden"
 disciplines = "Product design · Interaction design · Developer experience"
 role = "Sole designer and engineer"
 status = "Shipped, ongoing"
+project_url = "https://release.garden/"
+project_link_label = "Try release.garden"
 +++
 
 <figure class="case-study-media">

@@ -19,12 +19,12 @@
     {% endif %}
   </section>
 
-  <section class="home-section ux-home-section" aria-labelledby="user-experience-heading">
-    <div class="section-heading"><h2 id="user-experience-heading">user experience</h2><span class="heading-rule" aria-hidden="true"></span></div>
-    <p class="ux-intro">Case studies and explorations in product design, interaction, and developer experience.</p>
-    {% set ux = get_section(path="user-experience/_index.md") %}
+  {% set writing = get_section(path="writing/_index.md") %}
+  <section class="home-section ux-home-section" aria-labelledby="writing-heading">
+    <div class="section-heading"><h2 id="writing-heading">{{ writing.title }}</h2><span class="heading-rule" aria-hidden="true"></span></div>
+    <p class="ux-intro">{{ writing.description }}</p>
     <div class="project-list">
-      {% for item in ux.pages %}
+      {% for item in writing.pages %}
         <article class="project-item"><div>
           <h3><a href="{{ item.permalink }}">{{ item.title }} <span aria-hidden="true">↠</span></a></h3>
           <p>{{ item.description }}</p>

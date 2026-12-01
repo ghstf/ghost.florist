@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460" role="img" aria-labelledby="title">
+  <title id="title">At a relief counter, share eligibility and pick up a supply kit</title>
+  <rect width="1100" height="460" fill="#faf9f5"/>
+  <g fill="none" stroke="#366857" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M351 69 Q557 64 759 71 Q772 72 772 87 L770 139 Q770 153 752 153 L595 152 L565 175 L568 153 L350 153 Q336 151 336 136 L336 86 Q336 72 351 69 Z" fill="#e3eee6"/>
+    <path d="M365 111l10 11 19-24"/>
+    <path d="M195 215 Q191 182 216 171 Q244 160 260 183 Q272 205 254 225 Q224 247 203 224 Z M154 385 L156 298 Q157 262 197 252 Q253 234 279 267 L307 304 L366 284"/>
+    <path d="M238 285 L275 329 Q291 345 316 335 L370 313"/>
+    <path d="M366 281 L352 242 Q349 234 357 230 L388 219 Q396 217 399 225 L420 283 Q422 290 414 293 L384 304 Q375 307 372 298 Z" fill="#e3eee6"/>
+    <path d="M373 261l10 5 11-16"/>
+    <path d="M800 221 Q783 205 789 181 Q795 155 822 154 Q850 154 860 176 Q872 204 851 222 Q825 243 800 221 Z M900 310 L895 282 Q887 250 851 245 Q811 229 780 253 L738 277 L678 269 M848 275 L784 306 L720 296"/>
+    <path d="M530 320 Q743 315 941 319 L940 351 L531 354 Z M555 355v33 M912 352v36" fill="#e3eee6"/>
+    <path d="M566 255 L665 255 L687 276 L682 318 L565 320 Z M566 255l21 22 100-1 M587 277l-1 42 M618 277v22l22-1v-21" fill="#faf9f5"/>
+    <path d="M437 273 Q478 247 520 263 M502 248l20 15-21 11" stroke-dasharray="6 9"/>
+  </g>
+  <text x="563" y="123" fill="#244b3e" font-family="system-ui, sans-serif" font-size="33" text-anchor="middle">Eligible for a supply kit</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460" role="img" aria-labelledby="title">
+  <title id="title">From another sign-in provider to signing in with a wallet</title>
+  <rect width="1100" height="460" fill="#faf9f5"/>
+  <g fill="none" stroke="#366857" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M116 92 Q120 82 134 83 L422 87 Q438 87 439 103 L437 340 Q436 353 421 353 L125 351 Q112 351 112 335 Z M115 129 Q260 124 438 129"/>
+    <path d="M138 106h1 m15 0h1 m15 0h1"/>
+    <path d="M166 221 Q271 218 382 222 L381 284 Q266 287 167 282 Z" fill="#e3eee6"/>
+    <path d="M477 248 Q569 194 665 229 M648 212l19 18-25 9"/>
+    <path d="M733 218 L733 170 Q734 154 750 152 L907 129 Q922 127 924 145 L926 182"/>
+    <path d="M706 184 Q707 174 724 176 L944 181 Q957 181 957 195 L958 307 Q958 322 943 323 L720 320 Q705 319 705 306 Z" fill="#e3eee6"/>
+    <path d="M958 229 L911 228 Q880 229 880 251 Q880 270 912 270 L958 271 M899 249h2"/>
+  </g>
+  <g fill="#244b3e" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="274" y="190" font-size="33">Sign in with…</text>
+    <text x="274" y="261" font-size="27">Another provider</text>
+    <text x="832" y="376" font-size="32">Your wallet</text>
+  </g>
+</svg>
