@@ -57,7 +57,7 @@ Imagine you’ve been approved to pick up an emergency supply kit after a flood.
   <figcaption>The pickup I’d like to make possible, where the site needs only an answer about eligibility.</figcaption>
 </figure>
 
-If people can already walk up and get what they need, please don’t add Feron ID to that process. I want to replace checks that ask people to give up more privacy than they should have to. If all you need to know is whether someone’s eligible, just give ’em the kit.
+If people can already walk up and get what they need, please don’t add Feron ID to that process. I want to replace checks that ask people to give up more privacy than they should have to.
 
 I’m looking for four people to help found the Feron ID co-op. I’m open to better ideas for how we choose who validates on Anchor. I’d love to hear from people who’ve seen identity checks make it harder to get help and want to build something better.
 
