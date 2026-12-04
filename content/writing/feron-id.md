@@ -61,4 +61,4 @@ If people can already walk up and get what they need, please don’t add Feron I
 
 I’m looking for four people to help found the Feron ID co-op. I’m open to better ideas for how we choose who validates on Anchor. I’d love to hear from people who’ve seen identity checks make it harder to get help and want to build something better.
 
-If you’d like to help shape Feron ID into something that serves people and communities, [come talk to me](https://github.com/feron-id/governance/blob/HEAD/JOIN.md).
+If you’d like to help shape Feron ID into something that serves people and communities, [come talk to me](https://github.com/feron-id).
